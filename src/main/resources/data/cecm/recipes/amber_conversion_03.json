@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "moresnifferflowers:amber_shard"
+    }
+  },
+  "result": {
+    "item": "darkerdepths:amber",
+    "count": 1
+  }
+}

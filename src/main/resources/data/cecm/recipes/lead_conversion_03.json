@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "cgs:lead_ingot"
+    }
+  },
+  "result": {
+    "item": "oreganized:lead_ingot",
+    "count": 1
+  }
+}

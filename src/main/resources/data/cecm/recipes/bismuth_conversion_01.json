@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "cemm:bismuth_ingot"
+    }
+  },
+  "result": {
+    "item": "etcetera:bismuth_ingot",
+    "count": 1
+  }
+}

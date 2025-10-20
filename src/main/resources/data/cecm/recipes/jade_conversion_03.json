@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "cemm:jade"
+    }
+  },
+  "result": {
+    "item": "sullysmod:jade",
+    "count": 4
+  }
+}

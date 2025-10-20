@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "galosphere:silver"
+    }
+  },
+  "result": {
+    "item": "oreganized:silver",
+    "count": 1
+  }
+}
